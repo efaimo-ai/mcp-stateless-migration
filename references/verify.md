@@ -10,7 +10,7 @@ on one is a partial answer.
 npx efaimo@0.6.2 check --mcp "npx -y <the-server>"
 ```
 
-`efaimo@0.6.2` is the `latest` release on npm as of 2026-11-16. Expect:
+Captured with `efaimo@0.6.2` on 2026-11-16, when it was the `latest` release on npm. Expect:
 
 ```
 2026-07-28 readiness  clean, nothing to migrate

@@ -4,6 +4,13 @@ All notable changes to mcp-stateless-migration are documented here. Format follo
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- The pinned efaimo version is stated as a capture dated 2026-11-16, since
+  efaimo 0.7.0 is the `latest` release on npm from 2026-12-07.
+
 ## [0.1.1] - 2026-11-16
 
 ### Changed

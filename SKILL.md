@@ -68,8 +68,8 @@ npx efaimo@0.6.2 check --mcp https://host/mcp           # remote
 npx efaimo@0.6.2 check --mcp "<server>" --repo ./src    # also scan source
 ```
 
-`efaimo@0.6.2` is the `latest` release on npm as of 2026-11-16; the commands in
-this skill describe what that release does.
+The commands in this skill were captured with `efaimo@0.6.2` on 2026-11-16,
+when it was the `latest` release on npm, and describe what that release does.
 
 It prints a quality grade and, separately, a `2026-07-28 readiness` list: each
 item is a rule id (E101 to E118), what breaks, and the SEP that changed it.
